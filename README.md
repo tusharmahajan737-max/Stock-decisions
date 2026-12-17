@@ -5,8 +5,10 @@
     npm run dev       # http://localhost:5173
     npm run build     # output in dist/
 
-## Deploy
-Push to GitHub, import the repo in Vercel or Netlify. Build command `npm run build`, output `dist`.
+## Deploy to GitHub Pages
+GitHub Actions deploys the app when changes are pushed to `master` or `main`.
+Enable GitHub Pages in the repository settings and select **GitHub Actions** as the build and deployment source.
+The published site will be available at `https://tusharmahajan737-max.github.io/Stock-decisions/`.
 
 ## Structure
 - `src/App.jsx`: page layout, loading and error states, isPaid flag
